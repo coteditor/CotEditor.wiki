@@ -16,6 +16,6 @@ Followings are ready for CotEditor 2.0 and be able to use only with CotEditor 2.
 
 ## Legacy Syntax Styles
 
-Followings are and can be installed both to CotEditor 1.x and 2.x. However the features that were implemented on CotEditor 2.0 might not be supported. The legacy syntax style is the format which is used on CotEditor 1.x and written in plist. CotEditor 2.0 translates it into modern syntax style (YAML) on importing.
+Followings can be installed both to CotEditor 1.x and 2.x. However the features that were implemented on CotEditor 2.0 might not be supported. The legacy syntax style is the format which is used on CotEditor 1.x and written in plist. CotEditor 2.0 translates it into modern syntax style (YAML) on importing.
 
 *under consideration.*
