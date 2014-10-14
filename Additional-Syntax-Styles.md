@@ -18,21 +18,20 @@ Followings are ready for CotEditor 2.0 and be able to use only with CotEditor 2.
 
 Followings can be installed both to CotEditor 1.x and 2.x. However the features that were implemented on CotEditor 2.0 might not be supported. The legacy syntax style is the format which is used on CotEditor 1.x and written in plist. CotEditor 2.0 translates it into modern syntax style (YAML) on importing.
 
-| Package           | Style Names        | Author    | URL    |
-|-------------------|--------------------|-----------|--------|
-| ReVIEW            | ReVIEW             | kmuto     | [GitHub](https://github.com/kmuto/review-coteditor) |
-| peg4d-java        | PEG                | Y--Tamura | [GitHub](https://github.com/peg4d/peg4d-java) |
-| ActionScript 3.0  | ActionScript3.0    | yabuchany | [blog](http://yabuchany.com/blog/?p=1762) |
-| Processing        | Processing         | yabuchany | [blog](http://yabuchany.com/blog/?p=1726) |
-| ActionScript 3.0  | ActionScript3(CS5) | n-karasu  | [blog](http://d.hatena.ne.jp/n-karasu/20110112) |
-| MakeWeb           | makeweb            | n-karasu  | [blog](http://d.hatena.ne.jp/n-karasu/20110112) |
-| ECMAScript        | ECMAScript         | hanaden   | [web](http://www001.upp.so-net.ne.jp/hanaden/scripts.html) |
-| Ferite            | Ferite             | hanaden   | [web](http://www001.upp.so-net.ne.jp/hanaden/scripts.html) |
-| Gawk              | Gawk               | hanaden   | [web](http://www001.upp.so-net.ne.jp/hanaden/scripts.html) |
-| Gsed              | Gsed               | hanaden   | [web](http://www001.upp.so-net.ne.jp/hanaden/scripts.html) |
-| HyperCard         | HyperCard          | hanaden   | [web](http://www001.upp.so-net.ne.jp/hanaden/scripts.html) |
-| Icon              | Icon               | hanaden   | [web](http://www001.upp.so-net.ne.jp/hanaden/scripts.html) |
-| Pascal            | Pascal             | hanaden   | [web](http://www001.upp.so-net.ne.jp/hanaden/scripts.html) |
-| Tcl/Tk            | TclTk              | hanaden   | [web](http://www001.upp.so-net.ne.jp/hanaden/scripts.html) |
-| Z-Shell           | Z-Shell            | hanaden   | [web](http://www001.upp.so-net.ne.jp/hanaden/scripts.html) |
-| Sass              | SASS               | sivacchi  | [web](http://sync-d.jp/download/) |
+| Package           | Style Names      | Author    | URL    |
+|-------------------|------------------|-----------|--------|
+| ReVIEW            | ReVIEW           | kmuto     | [GitHub](https://github.com/kmuto/review-coteditor) |
+| peg4d-java        | PEG              | Y--Tamura | [GitHub](https://github.com/peg4d/peg4d-java) |
+|        | ActionScript3<br>Processing | yabuchany | [blog](http://yabuchany.com/blog/?p=1726) |
+| ActionScript 3.0  | ActionScript3.0  | n-karasu  | [blog](http://d.hatena.ne.jp/n-karasu/20110112) |
+| MakeWeb           | makeweb          | n-karasu  | [blog](http://d.hatena.ne.jp/n-karasu/20110112) |
+| ECMAScript        | ECMAScript       | hanaden   | [web](http://www001.upp.so-net.ne.jp/hanaden/scripts.html) |
+| Ferite            | Ferite           | hanaden   | [web](http://www001.upp.so-net.ne.jp/hanaden/scripts.html) |
+| Gawk              | Gawk             | hanaden   | [web](http://www001.upp.so-net.ne.jp/hanaden/scripts.html) |
+| Gsed              | Gsed             | hanaden   | [web](http://www001.upp.so-net.ne.jp/hanaden/scripts.html) |
+| HyperCard         | HyperCard        | hanaden   | [web](http://www001.upp.so-net.ne.jp/hanaden/scripts.html) |
+| Icon              | Icon             | hanaden   | [web](http://www001.upp.so-net.ne.jp/hanaden/scripts.html) |
+| Pascal            | Pascal           | hanaden   | [web](http://www001.upp.so-net.ne.jp/hanaden/scripts.html) |
+| Tcl/Tk            | TclTk            | hanaden   | [web](http://www001.upp.so-net.ne.jp/hanaden/scripts.html) |
+| Z-Shell           | Z-Shell          | hanaden   | [web](http://www001.upp.so-net.ne.jp/hanaden/scripts.html) |
+| Sass              | SASS             | sivacchi  | [web](http://sync-d.jp/download/) |
