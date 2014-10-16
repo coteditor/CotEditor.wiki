@@ -13,6 +13,6 @@ __Feel free to add your custom themes for CotEditor to this list, if you release
 
 ## Theme Converter
 
-The Theme Converter is a command line tool by @naotaka to convert Xcode theme files for CotEditor.
+The Theme Converter is a command line tool by [@naotaka](https://github.com/naotaka/) to convert Xcode theme files for CotEditor.
 
 https://github.com/naotaka/CotEditorThemeConverter
