@@ -1,0 +1,18 @@
+The lists for the themes that were made by users to install additionally.
+
+__Feel free to add your custom themes for CotEditor to this list, if you release yours.__
+
+
+## Themes
+
+| Package                | Description            | Author  | URL    |
+|------------------------|------------------------|---------|--------|
+| CotEditor Color Themes | more than 70 of themes | naotaka | [web](http://www.naotaka.com/coteditorthemes/) |
+
+
+
+## Theme Converter
+
+The Theme Converter is a command line tool by @naotaka to convert Xcode theme files for CotEditor.
+
+https://github.com/naotaka/CotEditorThemeConverter
