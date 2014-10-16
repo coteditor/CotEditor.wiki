@@ -1,4 +1,4 @@
-The lists for the themes that were made by users to install additionally.
+The list for the themes that were made by users to install additionally.
 
 __Feel free to add your custom themes for CotEditor to this list, if you release yours.__
 
