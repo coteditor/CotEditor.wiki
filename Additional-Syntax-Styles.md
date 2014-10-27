@@ -12,6 +12,7 @@ Followings are ready for CotEditor 2.0 and be able to use only with CotEditor 2.
 | HTML5               | HTML5<br>Cache Manifest                                       | 1024jp | [GitHub](https://github.com/1024jp/HTML5-coteditor) |
 | gnuplot             | gnuplot                                                       | 1024jp | [GitHub](https://github.com/1024jp/gnuplot-coteditor) |
 | ImageJ              | ImageJ Macro                                                  | 1024jp | [GitHub](https://github.com/1024jp/ImageJ-coteditor) |
+| Re:VIEW             | ReVIEW                                                        | kmuto  | [GitHub](https://github.com/kmuto/review-coteditor) |
 
 
 ## Legacy Syntax Styles
@@ -20,7 +21,6 @@ Followings can be installed both to CotEditor 1.x and 2.x. However the features 
 
 | Package           | Style Names      | Author    | URL    |
 |-------------------|------------------|-----------|--------|
-| ReVIEW            | ReVIEW           | kmuto     | [GitHub](https://github.com/kmuto/review-coteditor) |
 | peg4d-java        | PEG              | Y--Tamura | [GitHub](https://github.com/peg4d/peg4d-java) |
 |        | ActionScript3<br>Processing | yabuchany | [blog](http://yabuchany.com/blog/?p=1726) |
 | ActionScript 3.0  | ActionScript3.0  | n-karasu  | [blog](http://d.hatena.ne.jp/n-karasu/20110112) |
