@@ -35,3 +35,5 @@ Followings can be installed both to CotEditor 1.x and 2.x. However the features 
 | Tcl/Tk            | TclTk            | hanaden   | [web](http://www001.upp.so-net.ne.jp/hanaden/scripts.html) |
 | Z-Shell           | Z-Shell          | hanaden   | [web](http://www001.upp.so-net.ne.jp/hanaden/scripts.html) |
 | Sass              | SASS             | sivacchi  | [web](http://sync-d.jp/download/) |
+| ExtendScript      | ExtendScript     | ten       | [blog](http://chuwa.iobb.net/tech/archive/2010/07/javascript.html) |
+| MXML              | MXML             | ten       | [blog](http://chuwa.iobb.net/tech/archive/2012/06/post-14.html) |
