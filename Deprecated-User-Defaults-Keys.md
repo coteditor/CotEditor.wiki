@@ -2,14 +2,21 @@ Following keys were previously existed on CotEditor.
 
 Key                      | ver.  | Note
 ------------------------ | ----- | ------
-statusAreaFontName       | 1.3.1 |
-alphaOnlyTextView        | 1.4.1 |
-saveTypeCreator          | 1.4.1 |
-showWrappedLineMark      | 1.4.1 |
-showStatusThousSeparator | 1.4.1 |
-setHiliteLineColorToIMChars | 1.4.1 |
-gotoObjectMenuIndex      | 1.4.1 | hidden key
-statusAreaFontSize       | 1.4.1 | hidden key
+statusAreaFontName       | 1.4.0 |
+alphaOnlyTextView        | 1.5.0 |
+saveTypeCreator          | 1.5.0 |
+showWrappedLineMark      | 1.5.0 |
+showStatusThousSeparator | 1.5.0 |
+setHiliteLineColorToIMChars | 1.5.0 |
+HCCBackgroundColor       | 1.5.0 |
+HCCForeColor             | 1.5.0 |
+HCCSampleText            | 1.5.0 |
+HCCForeComboBoxData      | 1.5.0 |
+HCCBackComboBoxData      | 1.5.0 |
+foreColorCBoxIsOk        | 1.5.0 |
+backgroundColorCBoxIsOk  | 1.5.0 |
+gotoObjectMenuIndex      | 1.5.0 | hidden key
+statusAreaFontSize       | 1.5.0 | hidden key
 appendExtensionAtSaving  | 2.0.0 |
 NSDragAndDropTextDelay   | 2.0.0 |
 textColor                | 2.0.0 |
