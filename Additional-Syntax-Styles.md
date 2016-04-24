@@ -15,6 +15,7 @@ Followings are ready for CotEditor 2.0 and be able to use only with CotEditor 2.
 | ImageJ              | ImageJ Macro                                                  | 1024jp | [GitHub](https://github.com/1024jp/ImageJ-coteditor) |
 | Re:VIEW             | ReVIEW                                                        | kmuto  | [GitHub](https://github.com/kmuto/review-coteditor) |
 | Map Script          | Japan Minecraft PvP Map Script                                | GALAXYCOMET | [web](https://pvp.minecraft.jp/en/threads/4372) |
+| Sen Script          | SenScript                                                    | CupCarbon | [web](http://www.cupcarbon.com/senscript.html) |
 
 
 ## Legacy Syntax Styles
