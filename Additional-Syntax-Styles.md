@@ -8,7 +8,7 @@ Followings are ready for CotEditor 2.0 and be able to use only with CotEditor 2.
 
 | Package             | Style Names                                                   | Author | URL    |
 |---------------------|---------------------------------------------------------------|--------|--------|
-| Cocoa Developer Set | Xcode Project<br>Scripting Definition<br>Strings<br>CocoaPods | 1024jp | [GitHub](https://github.com/1024jp/CocoaDeveloperSet-coteditor) |
+| Cocoa Developer Set | Xcode Project<br>Scripting Definition<br>Strings<br>Crash Log<br>CocoaPods | 1024jp | [GitHub](https://github.com/1024jp/CocoaDeveloperSet-coteditor) |
 | HTML5               | HTML5<br>Cache Manifest                                       | 1024jp | [GitHub](https://github.com/1024jp/HTML5-coteditor) |
 | gnuplot             | gnuplot                                                       | 1024jp | [GitHub](https://github.com/1024jp/gnuplot-coteditor) |
 | MATLAB              | MATLAB                                                        | 1024jp | [GitHub](https://github.com/1024jp/MATLAB-coteditor) |
