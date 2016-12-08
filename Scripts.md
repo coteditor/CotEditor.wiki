@@ -1,0 +1,1 @@
+The lists for the CotEditor scripts that were made by users or CotEditor Project members to install additionally.
