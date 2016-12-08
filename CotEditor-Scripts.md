@@ -7,6 +7,6 @@ __Feel free to add your scripts for CotEditor to this list.__
 |---------------------|---------------------------------------------------------------|---------|--------|--------|
 | Sample Scripts      | Official script samples                                       | misc. | 1024jp | [GitHub](https://github.com/coteditor/SampleScripts) |
 | Emmet               | [Emmet](http://emmet.io) (ex. zen-coding) support for CotEditor                                        | JXA | Kaito Udagawa | [GitHub](https://github.com/umireon/coteditor-emmet) |
-| EditorConfig        | [EditorConfig](http://editorconfig.org) suuport for CotEditor                                                        | JXA | Kaito Udagawa | [GitHub](https://github.com/umireon/coteditor-editorconfig) |
+| EditorConfig        | [EditorConfig](http://editorconfig.org) Support for CotEditor                                                        | JXA | Kaito Udagawa | [GitHub](https://github.com/umireon/coteditor-editorconfig) |
 | LaTeX typeset       | Script Set for LaTeX typeset | AppleScript | yunarsoa | [Qiita](http://qiita.com/yunarsoa/items/6573bbfcd1814124bb2f) (ja) |
 | SVG Suite           | [Gapplin](http://gapplin.wolfrosch.com) (SVG Viewer) bridge                                       | AppleScript | 1024jp | [GitHub](https://github.com/1024jp/svg-coteditor) |
