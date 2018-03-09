@@ -17,6 +17,7 @@ Followings are ready for CotEditor 2.0 and able to use only with CotEditor 2.0 o
 | Map Script          | Japan Minecraft PvP Map Script                                | GALAXYCOMET | [web](https://pvp.minecraft.jp/en/threads/4372) |
 | Sen Script          | SenScript                                                    | CupCarbon | [web](http://www.cupcarbon.com/senscript.html) |
 | AsciiDoc            | AsciiDoc                                                      | usami-k | [GitHub](https://github.com/usami-k/AsciiDoc-coteditor) |
+| FileMaker           | FileMaker                                                     | frudens | [GitHub](https://github.com/frudens/filemaker-syntax-coteditor) |
 
 
 ## Legacy Syntax Styles
