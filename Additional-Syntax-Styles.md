@@ -18,6 +18,7 @@ Followings are ready for CotEditor 2.0 and able to use only with CotEditor 2.0 o
 | Sen Script          | SenScript                                                    | CupCarbon | [web](http://www.cupcarbon.com/senscript.html) |
 | AsciiDoc            | AsciiDoc                                                      | usami-k | [GitHub](https://github.com/usami-k/AsciiDoc-coteditor) |
 | FileMaker           | FileMaker                                                     | frudens | [GitHub](https://github.com/frudens/filemaker-syntax-coteditor) |
+| Dockerfile          | Dockerfile                                                    | mpapillon | [GitHub](https://github.com/mpapillon/Dockerfile-coteditor) |
 
 
 ## Legacy Syntax Styles
