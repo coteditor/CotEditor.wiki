@@ -8,6 +8,7 @@ __Feel free to add your custom themes for CotEditor to this list, if you release
 | Package                | Description            | Author  | URL    |
 |------------------------|------------------------|---------|--------|
 | CotEditor Color Themes | more than 70 of themes | naotaka | [web](http://www.naotaka.com/coteditorthemes/) |
+| Visual Studio dark theme | VS2017 dark and VSCode dark | abc1236762 | [web](https://github.com/coteditor/CotEditor/issues/813) |
 
 
 
