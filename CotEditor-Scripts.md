@@ -11,4 +11,4 @@ __Feel free to add your scripts for CotEditor to this list.__
 | LaTeX typeset       | Script Set for LaTeX typeset | AppleScript | yunarsoa | [Qiita](http://qiita.com/yunarsoa/items/6573bbfcd1814124bb2f) (ja) |
 | SVG Suite           | [Gapplin](http://gapplin.wolfrosch.com) (SVG Viewer) bridge                                       | AppleScript | 1024jp | [GitHub](https://github.com/1024jp/svg-coteditor) |
 | PHP syntax formatting | PHP syntax formatting/beautify with php-cs-fixer | PHP | schmelzer | [GitHub](https://github.com/uschmelzer/coteditor-scripting-test/blob/master/Scripts/Format-PHP/php-cs-fixer.php) |
-| PowerPack & Basic Pack     | Piyomaru's Scripts for daily use & basic samples                               | AppleScript| Piyomaru | [Piyomaru Software](http://piyocast.com/as/archives/7548) |
+| PowerPack & Basic Pack     | Piyomaru's ASOC Scripts for daily use & Basic samples                               | AppleScriptObjC/AppleScript| Piyomaru | [Piyomaru Software](http://piyocast.com/as/archives/7548) |
