@@ -19,7 +19,7 @@ Followings are ready for CotEditor 2.0 and able to use only with CotEditor 2.0 o
 | AsciiDoc            | AsciiDoc                                                      | usami-k | [GitHub](https://github.com/usami-k/AsciiDoc-coteditor) |
 | FileMaker           | FileMaker                                                     | frudens | [GitHub](https://github.com/frudens/filemaker-syntax-coteditor) |
 | Dockerfile          | Dockerfile                                                    | mpapillon | [GitHub](https://github.com/mpapillon/Dockerfile-coteditor) |
-
+| Ledger              | Ledger Bookkeeping  | Tony Edgecombe | [GitHub](https://github.com/tonyedgecombe/cot_ledger) |
 
 ## Legacy Syntax Styles
 
