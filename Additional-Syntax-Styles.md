@@ -22,6 +22,7 @@ Followings are ready for CotEditor 2.0 and able to use only with CotEditor 2.0 o
 | Ledger              | Ledger Bookkeeping                                            | Tony Edgecombe | [GitHub](https://github.com/tonyedgecombe/cot_ledger) |
 | [Gregorio](https://github.com/gregorio-project/gregorio) | GABC                     | Toinewh Ed. | [GitHub](https://github.com/Toinewh/CotEditor-GABC) |
 | [CUE](https://www.gnu.org/software/ccd2cue/manual/html_node/CUE-sheet-format.html#CUE-sheet-format) | CUE                     | Toinewh Ed. | [GitHub](https://github.com/Toinewh/CotEditor-CUE) |
+| なでしこ3 | なでしこ3                     | なでしこ | [web](https://nadesi.com/doc3/index.php?CotEditor) |
 
 ## Legacy Syntax Styles
 
