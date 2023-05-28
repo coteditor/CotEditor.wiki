@@ -23,7 +23,7 @@ Followings are ready for CotEditor 2.0 and able to use only with CotEditor 2.0 o
 | [Gregorio](https://github.com/gregorio-project/gregorio) | GABC                     | Toinewh Ed. | [GitHub](https://github.com/Toinewh/CotEditor-GABC) |
 | [CUE](https://www.gnu.org/software/ccd2cue/manual/html_node/CUE-sheet-format.html#CUE-sheet-format) | CUE                     | Toinewh Ed. | [GitHub](https://github.com/Toinewh/CotEditor-CUE) |
 | なでしこ3 | なでしこ3                     | なでしこ | [web](https://nadesi.com/doc3/index.php?CotEditor) |
-
+| [Terraform](https://developer.hashicorp.com/terraform/language/syntax/configuration) | Terraform | danielbmeireles | [GitHub](https://github.com/danielbmeireles) |
 ## Legacy Syntax Styles
 
 Followings can be installed both to CotEditor 1.x and 2.x. However, the features that were implemented on CotEditor 2.0 might not be supported. The legacy syntax style is the format which is used on CotEditor 1.x and written in plist. CotEditor 2.0 translates it into modern syntax style (YAML) on importing.
