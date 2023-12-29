@@ -25,6 +25,8 @@ Followings are ready for CotEditor 2.0 and able to use only with CotEditor 2.0 o
 | なでしこ3 | なでしこ3                     | なでしこ | [web](https://nadesi.com/doc3/index.php?CotEditor) |
 | [Terraform](https://developer.hashicorp.com/terraform/language/syntax/configuration) | Terraform | danielbmeireles | [GitHub](https://github.com/danielbmeireles/coteditor-terraform) |
 | PowerShell | PowerShell | CountlessNumber | [GitHub](https://github.com/CountlessNumber/CotEditor-PowerShell) |
+| PRQL | PRQL | vanillajonathan | [GitHub](https://github.com/PRQL/prql/tree/main/grammars/CotEditor) |
+
 ## Legacy Syntax Styles
 
 Followings can be installed both to CotEditor 1.x and 2.x. However, the features that were implemented on CotEditor 2.0 might not be supported. The legacy syntax style is the format which is used on CotEditor 1.x and written in plist. CotEditor 2.0 translates it into modern syntax style (YAML) on importing.
