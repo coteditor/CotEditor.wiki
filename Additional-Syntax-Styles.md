@@ -27,6 +27,7 @@ Followings are ready for CotEditor 2.0 and able to use only with CotEditor 2.0 o
 | [Terraform](https://developer.hashicorp.com/terraform/language/syntax/configuration) | Terraform | danielbmeireles | [GitHub](https://github.com/danielbmeireles/coteditor-terraform) |
 | PowerShell | PowerShell | CountlessNumber | [GitHub](https://github.com/CountlessNumber/CotEditor-PowerShell) |
 | PRQL | PRQL | vanillajonathan | [GitHub](https://github.com/PRQL/prql/tree/main/grammars/CotEditor) |
+| TDB | TDB | amkrajewski | [GitHub](https://github.com/amkrajewski/TDB-Highlighter/tree/main/CotEditor) |
 
 ## Legacy Syntax Styles
 
