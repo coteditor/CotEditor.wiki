@@ -11,7 +11,7 @@ __Feel free to add your custom themes for CotEditor to this list, if you release
 | Visual Studio dark theme | VS2017 dark and VSCode dark | abc1236762 | [web](https://github.com/coteditor/CotEditor/issues/813) |
 | Dracula theme | A dark theme for CotEditor | yougotwill | [web](https://github.com/yougotwill/dracula-coteditor) |
 | XCode Syntax Theme | Dark XCode syntax theme | JARVIS-AI | [web](https://github.com/JARVIS-AI/coteditor-theme) |
-| Catppuccin theme | catppuccin | [web](https://github.com/catppuccin/coteditor) |
+| Catppuccin theme | Soothing pastel theme for CotEditor | catppuccin | [web](https://github.com/catppuccin/coteditor) |
 
 
 ## Theme Converter
