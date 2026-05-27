@@ -12,6 +12,7 @@ __Feel free to add your custom themes for CotEditor to this list, if you release
 | Dracula theme | A dark theme for CotEditor | yougotwill | [web](https://github.com/yougotwill/dracula-coteditor) |
 | XCode Syntax Theme | Dark XCode syntax theme | JARVIS-AI | [web](https://github.com/JARVIS-AI/coteditor-theme) |
 | Catppuccin theme | Soothing pastel theme for CotEditor | catppuccin | [web](https://github.com/catppuccin/coteditor) |
+| Everforest | Dark and light themes in Hard/Medium/Soft variants | Vasyl Romanets | [web](https://github.com/VasylRomanets/everforest-coteditor) |
 
 
 ## Theme Converter
