@@ -28,6 +28,9 @@ Followings are ready for CotEditor 2.0 and able to use only with CotEditor 2.0 o
 | PowerShell | PowerShell | CountlessNumber | [GitHub](https://github.com/CountlessNumber/CotEditor-PowerShell) |
 | PRQL | PRQL | vanillajonathan | [GitHub](https://github.com/PRQL/prql/tree/main/grammars/CotEditor) |
 | TDB | TDB | amkrajewski | [GitHub](https://github.com/amkrajewski/TDB-Highlighter/tree/main/CotEditor) |
+| Spin/PASM | Spin, PASM | feilipu | [GitHub](https://github.com/feilipu/coteditor-spin-pasm) |
+| Zilog/Intel | 8080, 8085, gbz80, z80, z180 | feilipu | [GitHub](https://github.com/feilipu/coteditor-spin-pasm) |
+
 
 ## Legacy Syntax Styles
 
