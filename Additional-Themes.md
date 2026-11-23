@@ -14,6 +14,7 @@ __Feel free to add your custom themes for CotEditor to this list, if you release
 | Catppuccin theme | Soothing pastel theme for CotEditor | catppuccin | [web](https://github.com/catppuccin/coteditor) |
 | Everforest | Warm and calming green-based theme | Vasyl Romanets | [web](https://github.com/vasylromanets/everforest-coteditor) |
 | Rosé Pine | All natural pine, faux fur and a bit of soho vibes | Vasyl Romanets | [web](https://github.com/vasylromanets/rose-pine-coteditor) |
+| Monokai Pro (CE) | Monokai Pro (CE) is free, non-commercial and open source. | [halacoglu](https://github.com/halacoglu) | [GitHub](https://github.com/monokai-pro/coteditor) |
 
 
 ## Theme Converter
